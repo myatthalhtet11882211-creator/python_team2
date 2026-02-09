@@ -8,4 +8,4 @@ while ( a <= 5 ) :
 #     x = 0
 # while (x <= 5) :
 #     print (f"{name} {x}")
-#     a 
+#     a += 1
